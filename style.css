@@ -1,0 +1,41 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+html{
+  font-size: 10px;
+}
+body{
+  background-color: rgb(4, 11, 22);
+}
+
+.parent{
+  margin: 50px auto;
+  text-align: center;
+  width: 30%;
+  border-left: 5px solid purple;
+  padding-left: 15px;
+}
+h2{
+  margin: 20px 0 15px;
+  font-size: 3.2rem;
+  letter-spacing: 2px;
+color:red;
+  font-style: italic;
+
+}
+
+p{
+  text-transform:capitalize;
+  font-size: 1.8rem;
+  font-weight: 200;
+  color:rgb(202, 116, 31);
+}
+
